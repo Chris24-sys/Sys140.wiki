@@ -11,7 +11,17 @@
 ### ALUS
 * To do calculations and comparison logic, the CPU has a special component called the arithmetic logic unit that does the job. It connects to the registers, control unit, and internal buses. 
 * The control unit manages activities inside the processors. The I/O unit manages outgoing and incoming data in the CPU. The registers serve as a high speed storage and store data before the bits are processed.
+
 ### Processing Data
 * Each letter is represented by eight 1s and 0s.The greater number of lanes in a CPU, the faster data can be processed.There are also smaller internal buses used to divide the data even more to make the processing faster. 
 * The can be pushed past its limits to provide more processing power. 
 ## Cache
+* Cache memory is a fast memory used to increase the speed of a processor. L1 and L2 cache are usually found in the CPU or its housing. L3 cache can be found on the motherboard or in some high performance CPU's.
+## Clocking
+* A computer generates a clock signal used to control the 1s and 0s coming to and from the CPU. Data is sent 4 times in one clock cycle.
+## Graphics Processing Unit (GPU)
+* The GPU provides better performance with video. It can either be integrate on a CPU (iGPU), or it can be an external video card.
+## Processor Cooling
+* The CPU can overheat, so to combat this, we can use cooling to reduce the heat. This can either be through a heat sink and fan or liquid cooling. When installing the cooling, thermal paste is used to absorb heat from the CPU. 
+## Chipset 
+* Chipsets work together to process data or allow certain features. 
