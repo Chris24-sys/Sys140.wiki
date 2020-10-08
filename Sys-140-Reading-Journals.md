@@ -25,3 +25,4 @@
 * The CPU can overheat, so to combat this, we can use cooling to reduce the heat. This can either be through a heat sink and fan or liquid cooling. When installing the cooling, thermal paste is used to absorb heat from the CPU. 
 ## Chipset 
 * Chipsets work together to process data or allow certain features. 
+# Week 3 Readings
