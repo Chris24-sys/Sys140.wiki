@@ -26,3 +26,8 @@
 ## Chipset 
 * Chipsets work together to process data or allow certain features. 
 # Week 3 Readings
+## Overview
+* There are two main types of memory, RAM(Random Access Memory) and ROM(Read Only Memory)
+* RAM is volatile, which means data all data is deleted once there is no more power. And ROM is non-volatile which means all data remains if the power is removed. 
+* There are two types of RAM, DRAM and SRAM. DRAM is slower because it has to refresh itself. SRAM, or cache, holds the most frequently used data on a system. 
+## Memory Installation
