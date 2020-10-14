@@ -31,3 +31,17 @@
 * RAM is volatile, which means data all data is deleted once there is no more power. And ROM is non-volatile which means all data remains if the power is removed. 
 * There are two types of RAM, DRAM and SRAM. DRAM is slower because it has to refresh itself. SRAM, or cache, holds the most frequently used data on a system. 
 ## Memory Installation
+### Module Type
+* There are 3 main memory module types, DDR, DDR2, DDR3, and DDR4. The higher the number the faster the speeds and the amount of voltage needed to operate.
+* DDR has 184 pins, DDR2 and 3 have 240 pins, and DDR4 has 288 pins
+### Memory Features
+* There are 10 memory features. They are parity, non-parity, ECC, unbuffered memory,buffered memory, SPD, single/double sided memory, dual voltage memory, and XMP
+## Window Disk Caching
+* Virtual memory allows the computer to use the hard drive like RAM. A paging file is what allows applications to use the hard drive as RAM.
+## Monitoring memory usage
+* The task manager has a performance utility feature that allows you to see all performance information of your current memory.
+## Flash Memory
+* Flash memory is a nonvolatile solid state memory that is responsible for holding data when the computer is off. It is used as a replacement for the bios chip.
+## Guiding Questions
+* 1. My personal computer as of now would need a smaller page file because I just used my laptop for school work. I am not running any big programs
+* 3. I think it would be a good idea to replace spinning disk drives with flash drives because it would minimize the read and write time of spinning disk drives.
