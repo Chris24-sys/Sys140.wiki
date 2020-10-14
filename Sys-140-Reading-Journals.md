@@ -51,4 +51,8 @@
 ## Hard Drive Overview
 * A popular device for storing data is hard drives. They can be used internally or externally.
 * It holds more memory than flash drives and its capacity goes into the terabytes.
-* Hard drives use magnets to read and write data. It is made up of disks called platters, and an actuator arm that reads and writes the data.
+* Hard drives use magnets to read and write data. It is made up of disks called platters, and an actuator arm that reads and writes the data on sections called tracks.
+## SSD Overview
+* Another popular device that either uses DRAM or nonvolatile flash memory to store data. It does not have any moving parts like the hard drive hence the name solid state drive.
+## Hard Drive Interfaces
+* 
