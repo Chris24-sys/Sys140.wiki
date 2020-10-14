@@ -45,3 +45,10 @@
 ## Guiding Questions
 * 1. My personal computer as of now would need a smaller page file because I just used my laptop for school work. I am not running any big programs
 * 3. I think it would be a good idea to replace spinning disk drives with flash drives because it would minimize the read and write time of spinning disk drives.
+# Week 4 Readings
+## Storage Device Overview 
+* Storage devices are the components responsible for storing all of the computers data. Optical, flash, and magnetic media are all mediums used to store data. Cloud storage allows users to store data via the internet and it connects the user to a company's data servers.
+## Hard Drive Overview
+* A popular device for storing data is hard drives. They can be used internally or externally.
+* It holds more memory than flash drives and its capacity goes into the terabytes.
+* Hard drives use magnets to read and write data. It is made up of disks called platters, and an actuator arm that reads and writes the data.
