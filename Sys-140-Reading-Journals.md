@@ -55,4 +55,9 @@
 ## SSD Overview
 * Another popular device that either uses DRAM or nonvolatile flash memory to store data. It does not have any moving parts like the hard drive hence the name solid state drive.
 ## Hard Drive Interfaces
-* 
+* Most popular interfaces are IDE, EIDE, and SATA. IDE and EIDE are most common for home and office computers. SATA are also used in laptops and PC's.
+## Hard Drive Preparation
+* A cluster is the minimum amount of spaced reserved for one file and is compiled of different sectors.The OS is responsible for setting aside one cluster for every file.
+## Fault Tolerance
+* RAID(Redundant Array of Independent Disks) is a drive array that uses two or more drives for both speed and redundancy. There are 5 levels that offer different speed and redundancy.
+
