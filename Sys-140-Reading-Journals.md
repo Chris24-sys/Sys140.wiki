@@ -60,4 +60,17 @@
 * A cluster is the minimum amount of spaced reserved for one file and is compiled of different sectors.The OS is responsible for setting aside one cluster for every file.
 ## Fault Tolerance
 * RAID(Redundant Array of Independent Disks) is a drive array that uses two or more drives for both speed and redundancy. There are 5 levels that offer different speed and redundancy.
-
+# Week 5 Readings
+## Design Overview
+* Designing computer parts involves a certain process of thinking. Benjamin Bloom created the Bloom's taxonomy. It begins with remembering, then understanding, applying, analyzing, evaluating, and finally creating.
+## Computer System Design
+* There are many uses for a computer and depending what the user wants the computer for, there are many different configurations to choose. Computer uses can vary from gaming to office and even network storage.
+## Motherboard and Associated Component Design
+* The motherboard and CPU are made with each other in mind. Specific motherboards are only compatible with certain CPU's and vice versa. If you purchase an intel CPU you will need an intel motherboard to go along with that.
+## Storage subsystem Design
+* The two most popular storage devices, SSD and HDD, both have different features. They vary from speed, size, cache amount, power connections, and even data connections.
+## Troubleshooting Overview
+* In order to troubleshoot a problem in your computer it is best to follow steps. This will help you to formulate an idea as to why the problem is occurring. First step is to identify the problem, then create a theory as to why the problem is occurring, followed by testing the theory, creating a plan and solution, ensure functionality, and document data.
+# Guiding Questions
+* 1. The three most important components to think about is the motherboard, CPU, and p\. If I was building a computer for another family member I would think about the motherboard, CPU, and RAM.
+* When I last troubleshooted my computer I did follow the steps. I learned about this process before and it has always stuck with me as it is the most efficient way of troubleshooting.  
