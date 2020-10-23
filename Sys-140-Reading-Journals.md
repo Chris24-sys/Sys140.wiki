@@ -93,3 +93,6 @@
 ## Task Manager
 * Task manager is a utility that allows you to see what applications are loaded into the memory, processes that are running, processor usage, and memory details.
 * Task manager is commonly used to kill an application after it has stopped responding.
+## Guiding Questions
+* 1. I think a shared folder wouldn't help with my day to day tasks because I do not need to share many files as I do a lot of individual work. And there are easier ways to share work now especially via a cloud service such as google drive.
+* Windows task manager is a useful tool because it allows you to forcefully quit an application after it has not responded. This saves all that time waiting for the computer to resolve the issue and having it just tell you the program is not responding. I have used it in the past to record the memory usage and see if there was a program using too much memory. 
