@@ -71,6 +71,8 @@
 * The two most popular storage devices, SSD and HDD, both have different features. They vary from speed, size, cache amount, power connections, and even data connections.
 ## Troubleshooting Overview
 * In order to troubleshoot a problem in your computer it is best to follow steps. This will help you to formulate an idea as to why the problem is occurring. First step is to identify the problem, then create a theory as to why the problem is occurring, followed by testing the theory, creating a plan and solution, ensure functionality, and document data.
-# Guiding Questions
+## Guiding Questions
 * 1. The three most important components to think about is the motherboard, CPU, and p\. If I was building a computer for another family member I would think about the motherboard, CPU, and RAM.
 * When I last troubleshooted my computer I did follow the steps. I learned about this process before and it has always stuck with me as it is the most efficient way of troubleshooting.  
+# Week 6 Readings
+
