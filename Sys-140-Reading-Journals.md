@@ -75,4 +75,21 @@
 * 1. The three most important components to think about is the motherboard, CPU, and p\. If I was building a computer for another family member I would think about the motherboard, CPU, and RAM.
 * When I last troubleshooted my computer I did follow the steps. I learned about this process before and it has always stuck with me as it is the most efficient way of troubleshooting.  
 # Week 6 Readings
-
+## Computer Management Console
+* The computer management console holds tools called snap-ins that are used to maintain a computer. 
+* The three main tool categories are system tools, storage, and Services and Applications.
+## Managing Services and Applications
+* Common options under Services and Applications are telephony, WMI control, services, and indexing services. 
+* A service is an application that can be started using the Services and Application window or started when the computer boots up.
+## Overview of the Windows Boot Process
+* After a computer boots up and has done the POST, it looks for an OS. You can boot using an internal hard drive partition, optical disk, external hard drive, or a network boot.
+* The system volume is the drive partition that has the files needed to load the OS. The boot volume is the drive partition that has the OS files. These can both be on the same drive partition.
+## Recovery Console
+* The recovery console is used to access various tools used to troubleshoot an OS that is not booting or functioning properly.
+## Advanced Boot Options/Startup Settings Menu
+* You can use the Advance Boot Options menu when windows does not boot properly. Some of the tools included are Last Known Good Configuration, Safe Mode, Windows Recovery Environment, and Startup Repair.
+## System Configuration Utility
+* This utility allows you to disable one or more startup startup programs and services via the msconfig command.
+## Task Manager
+* Task manager is a utility that allows you to see what applications are loaded into the memory, processes that are running, processor usage, and memory details.
+* Task manager is commonly used to kill an application after it has stopped responding.
