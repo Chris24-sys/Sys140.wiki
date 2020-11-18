@@ -96,3 +96,7 @@
 ## Guiding Questions
 * 1. I think a shared folder wouldn't help with my day to day tasks because I do not need to share many files as I do a lot of individual work. And there are easier ways to share work now especially via a cloud service such as google drive.
 * Windows task manager is a useful tool because it allows you to forcefully quit an application after it has not responded. This saves all that time waiting for the computer to resolve the issue and having it just tell you the program is not responding. I have used it in the past to record the memory usage and see if there was a program using too much memory. 
+# Week 8 Readings
+## Guiding Questions
+* 1. For a keyboard, I think the best I/O method would be serial because it just needs to input the keys being typed. 
+* 2. I think serial transmission would be better when communicating longer distances because all the packets will be delivered one bit at a time which lowers the risk of packet loss.
