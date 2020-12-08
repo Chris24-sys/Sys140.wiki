@@ -100,3 +100,13 @@
 ## Guiding Questions
 * 1. For a keyboard, I think the best I/O method would be serial because it just needs to input the keys being typed. 
 * 2. I think serial transmission would be better when communicating longer distances because all the packets will be delivered one bit at a time which lowers the risk of packet loss.
+# Week 9 Readings
+## System Utilities
+* A system utility software is specialized software that allows the user to preform maintenance tasks. These utilities range from file manager, image viewer, and disk cleanup to screen savers, file compression, and media player.
+## Networking Overview
+* A network is a group of 2 or more devices that are able to communicate and share data between each other. The different types of networks are PAN, LAN, MAN, WAN, WLAN, WWAN, and WMN.
+## Network Topologies
+* A network topology is how the physical network is wired or connected. There are 6 topologies used in networking, star, extended star, hierarchal, ring, bus, and mesh topology. Larger networks may have a combination of either of these topologies to fit their needs as an organization. 
+## OSI Model
+* The International Organization for Standardization (ISO) created a model for network communication. This model is known as the OSI model (Open Systems Interconnect). This was the model that was replaced by the newer TCP/IP model. It is the standard for sending data over a network. It follows a specific order from the bottom to top starting with the physical layer, followed by data link, network, transport, session, presentation, and finally the application layer.  
+## TCP/IP Model
