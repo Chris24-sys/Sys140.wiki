@@ -123,3 +123,5 @@
 * 1. I would classify Champlain's network as a CAN because as the name says, it is a campus area network. 
 * 2. To describe a network I would use the OSI model because it is more specific in its steps so you get an overall idea of what happens physically.
 * 3. If Champlain had a class A network there would be able to have a lot more devices that can connect their network. A downside is that along with a bigger network, there as to be an upgrade in security which means more money will be needed to operate the network securely. 
+# Week 12 Readings
+* 
