@@ -110,3 +110,16 @@
 ## OSI Model
 * The International Organization for Standardization (ISO) created a model for network communication. This model is known as the OSI model (Open Systems Interconnect). This was the model that was replaced by the newer TCP/IP model. It is the standard for sending data over a network. It follows a specific order from the bottom to top starting with the physical layer, followed by data link, network, transport, session, presentation, and finally the application layer.  
 ## TCP/IP Model
+* The TCP/IP (Transmission Control Protocol/Internet Protocol) model is the new standard for internet communication and how data is sent over a network. The TCP/IP is a suite of protocols meaning it includes more than 1. It includes protocols such as TCP, IP, HTTP, FTP, and DHCP. 
+## Network Addressing
+* In a network, there are two main types of address used, MAC and IP addresses. 
+* MAC addresses are unique to every device. It has 48 bits where the first 24 represent the manufacturer, and the last 24 are the devices physical address. It is also known as a layer 2 address or physical address.
+*IP addresses are used as logical address for devices and they either have an IPv4 or IPv6 address. The IPv4 address has 32 bits while the IPv6 has 128 bits in hexadecimal. 
+## More IPv4 Addressing
+* An IP address can be broken up into the network and host number. The network number identifies which network the device is on. The host address represents the device itself. There are three classes of IP addresses, class A, B, and C.
+## Network Troubleshooting 
+* There are certain commands we can use to troubleshoot. Some commands are ipconfig, ping, tracert, nslookup, net, and netdom. They each vary in purpose but overall can help you troubleshoot a network problem. 
+## Guiding Questions
+* 1. I would classify Champlain's network as a CAN because as the name says, it is a campus area network. 
+* 2. To describe a network I would use the OSI model because it is more specific in its steps so you get an overall idea of what happens physically.
+* 3. If Champlain had a class A network there would be able to have a lot more devices that can connect their network. A downside is that along with a bigger network, there as to be an upgrade in security which means more money will be needed to operate the network securely. 
