@@ -12,3 +12,9 @@
 * After that we had to differentiate the 3 intel processor types and compare an AMD and Intel processor. 
 # Lab #3 Process Lab: Accessing Data In Memory
 * 
+# Lab #8a
+* In the windows command prompt, you can use the tracert command and the nslookup command as network diagnostic tools
+## Nslookup 
+* Nslookup is used to obtain the domain name, IP address, or other DNS records of a network.
+## Tracert
+* The tracert command is used to display the route packets take and measure their delay.  
